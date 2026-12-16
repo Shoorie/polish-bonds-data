@@ -808,6 +808,10 @@
     {
       "month": "2026-10",
       "yearOnYearBasisPoints": 350
+    },
+    {
+      "month": "2026-11",
+      "yearOnYearBasisPoints": 310
     }
   ]
 }
